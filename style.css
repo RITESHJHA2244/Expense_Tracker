@@ -4,7 +4,7 @@
 }
 
 body {
-  background: linear-gradient(135deg, #11998e, #38ef7d);
+  background: linear-gradient(135deg, #1ecbe1, #48f0ad);
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -74,3 +74,4 @@ li.plus {
 li.minus {
   border-right: 5px solid red;
 }
+
